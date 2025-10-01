@@ -1,0 +1,23 @@
+# config/keys.yml
+LEFT: left
+RIGHT: right
+UP: up
+DOWN: down
+
+JUMP: z
+ATTACK: x
+DASH: c
+
+BIND: a          # Legatura
+# INVENTORY: i
+# MAP: m
+# EMBLEM: q
+
+# MAP_OVERLAY: tab # "Mappa" a destra (Tab)
+
+# HARPOON: s       # Arpione
+# AGHIRONDA: d
+# ABILITY: f       # Abilità / Strumento
+# CHALLENGE: v     # Sfida
+# DIARY: j         # Diario
+# TASKS: t         # Compiti

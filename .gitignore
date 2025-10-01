@@ -1,0 +1,3 @@
+core/__pycache__/*
+train/checkpoints/*
+train/ppo_silksong_logs/*
